@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# IDE & OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Assessment prompt & supplied raw datasets (not redistributed)
+Freight_Rate_ML_Assessment.pdf
+score.py
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+data/december_chart_inputs.csv
