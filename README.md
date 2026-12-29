@@ -1,6 +1,10 @@
-# Spotter Freight Rate Prediction Challenge (ASM-0009)
+# Spotter Freight Rate Prediction Pipeline
 
 A reproducible, leak-free machine learning solution for predicting truckload freight rates (`posted_rate`) on strictly future lanes and generating a 31-day fixed-input December 2025 forecast.
+
+- **Walkthrough Video:** https://youtu.be/UU2dlkTIlOk
+- **Ownership:** Independent machine learning project by [Shahid Hasan Shovu](https://github.com/mrshanshuvo).
+- **CI:** GitHub Actions (`.github/workflows/ci.yml`) syntax-checks all Python scripts and validates committed prediction CSV schemas/bounds and CV artifacts without requiring private datasets.
 
 ## Overview & Assessment Objective
 
