@@ -1,0 +1,62 @@
+{
+  "selected_model": "LGBM_L1_withMI",
+  "selected_family": "lgbm_l1",
+  "selected_use_market_index": true,
+  "selected_trim_core": false,
+  "selected_cv_mean": {
+    "raw_mae": 111.4473,
+    "raw_rmse": 626.7922,
+    "raw_mape": 4.8146,
+    "raw_r2": 0.8258,
+    "core_mae": 58.3607,
+    "core_rmse": 83.4462,
+    "core_mape": 2.4865,
+    "core_r2": 0.9959
+  },
+  "december_strategy": "companion_no_market_index_same_architecture",
+  "december_model": "lgbm_l1_noMI_for_dec",
+  "validation_pred_stats": {
+    "count": 12000,
+    "min": 180.33,
+    "median": 1940.26,
+    "mean": 2241.61,
+    "max": 6610.01,
+    "std": 1290.12
+  },
+  "december_pred_stats": {
+    "count": 31,
+    "min": 776.07,
+    "median": 786.71,
+    "mean": 786.6,
+    "max": 795.76,
+    "std": 5.67
+  },
+  "features_used": [
+    "distance",
+    "log_distance",
+    "inv_distance",
+    "abs_weight",
+    "dow_sin",
+    "dow_cos",
+    "doy_sin",
+    "doy_cos",
+    "is_weekend",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "delta_lat",
+    "delta_lon",
+    "haversine_miles",
+    "bearing_sin",
+    "bearing_cos",
+    "market_index",
+    "equipment"
+  ],
+  "train_fit_rows": 48000,
+  "train_total_rows": 48000,
+  "dropped_features": [
+    "quote_signal"
+  ],
+  "random_state": 42
+}
